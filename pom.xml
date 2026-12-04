@@ -39,7 +39,7 @@
         <jacoco.version>0.8.16</jacoco.version>
         <jacoco.line.minimum>0.80</jacoco.line.minimum>
         <checkstyle-plugin.version>3.6.0</checkstyle-plugin.version>
-        <checkstyle.version>14.4.0</checkstyle.version>
+        <checkstyle.version>14.5.0</checkstyle.version>
     </properties>
 
     <dependencyManagement>
